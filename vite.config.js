@@ -3,7 +3,7 @@ import monkey from 'vite-plugin-monkey';
 
 const REPO = 'sobakintech/userscripts';
 const FILE = 'ometv-ip-grabber.user.js';
-const installUrl = `https://raw.githubusercontent.com/${REPO}/main/${FILE}`;
+const installUrl = `https://raw.githubusercontent.com/${REPO}/main/ometv-ip-grabber/${FILE}`;
 
 // Version comes from the release tag (e.g. tag `v2` -> `2`); non-release builds are 0.0.0.
 const VERSION = process.env.VERSION || '0.0.0';
@@ -26,7 +26,7 @@ export default defineConfig({
         match: ['*://ome.tv/*', '*://*.ome.tv/*'],
         'run-at': 'document-start',
         grant: 'none',
-        homepage: `https://github.com/${REPO}`,
+        homepage: `https://github.com/${REPO}/tree/main/ometv-ip-grabber`,
         supportURL: `https://github.com/${REPO}/issues`,
         downloadURL: installUrl,
         updateURL: installUrl,
