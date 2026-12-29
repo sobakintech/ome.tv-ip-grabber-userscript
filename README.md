@@ -1,5 +1,9 @@
 # OmeTV IP Grabber
 
+> [!IMPORTANT]
+> This script moved to [sobakintech/userscripts](https://github.com/sobakintech/userscripts#ometv-ip-grabber). This repo is archived and gets no more updates.
+> [Install it from there](https://raw.githubusercontent.com/sobakintech/userscripts/main/ometv-ip-grabber.user.js). If you already have it installed, it switches over by itself with the next update.
+
 A userscript that shows you the IP address of the stranger you're matched with on
 [ome.tv](https://ome.tv). The IP appears right in the chat, next to the country flag ome.tv already
 shows on its "Connection established." line, and you can click it to copy.
@@ -19,8 +23,8 @@ location and network inline without hovering or opening anything.
   Tampermonkey.
 
 **2. Install the script.** Open
-[ometv-ip-grabber.user.js](https://github.com/sobakintech/ome.tv-ip-grabber-userscript/releases/latest/download/ometv-ip-grabber.user.js)
-(latest release). Your userscript manager will show its install page, where you click **Install**.
+[ometv-ip-grabber.user.js](https://raw.githubusercontent.com/sobakintech/userscripts/main/ometv-ip-grabber.user.js)
+Your userscript manager will show its install page, where you click **Install**.
 Updates then arrive automatically.
 
 ## Develop (hot reload)

@@ -1,9 +1,9 @@
 import { defineConfig } from 'vite';
 import monkey from 'vite-plugin-monkey';
 
-const REPO = 'sobakintech/ome.tv-ip-grabber-userscript';
+const REPO = 'sobakintech/userscripts';
 const FILE = 'ometv-ip-grabber.user.js';
-const releaseAsset = `https://github.com/${REPO}/releases/latest/download/${FILE}`;
+const installUrl = `https://raw.githubusercontent.com/${REPO}/main/${FILE}`;
 
 // Version comes from the release tag (e.g. tag `v2` -> `2`); non-release builds are 0.0.0.
 const VERSION = process.env.VERSION || '0.0.0';
@@ -28,8 +28,8 @@ export default defineConfig({
         grant: 'none',
         homepage: `https://github.com/${REPO}`,
         supportURL: `https://github.com/${REPO}/issues`,
-        downloadURL: releaseAsset,
-        updateURL: releaseAsset,
+        downloadURL: installUrl,
+        updateURL: installUrl,
       },
       build: {
         fileName: FILE,
